@@ -1,0 +1,205 @@
+{
+ "land_km2": 100200.0,
+ "full_GW": {
+  "low": 2505.0,
+  "mid": 4008.0,
+  "high": 6012.0
+ },
+ "tiers": {
+  "A": {
+   "GW": 200,
+   "km2_mid": 5000.0,
+   "pct_of_egypt": 0.499001996007984,
+   "TWh": {
+    "pess": 380.0,
+    "mid": 420.0,
+    "opt": 460.0
+   },
+   "GW_per_year_20y": 10.0,
+   "share_of_global_1200GW": 0.8333333333333334,
+   "pess": {
+    "pv": 140.0,
+    "storage": 75.0,
+    "grid": 28.0,
+    "capex": 243.0,
+    "annual": 29.574891625524003,
+    "cents_kwh": 7.782866217243159
+   },
+   "mid": {
+    "pv": 110.0,
+    "storage": 36.0,
+    "grid": 20.0,
+    "capex": 166.0,
+    "annual": 17.254084520308375,
+    "cents_kwh": 4.108115361978185
+   },
+   "opt": {
+    "pv": 90.0,
+    "storage": 18.0,
+    "grid": 14.0,
+    "capex": 122.0,
+    "annual": 11.479207504848667,
+    "cents_kwh": 2.495479892358406
+   }
+  },
+  "B": {
+   "GW": 800,
+   "km2_mid": 20000.0,
+   "pct_of_egypt": 1.996007984031936,
+   "TWh": {
+    "pess": 1520.0,
+    "mid": 1680.0,
+    "opt": 1840.0
+   },
+   "GW_per_year_20y": 40.0,
+   "share_of_global_1200GW": 3.3333333333333335,
+   "pess": {
+    "pv": 560.0,
+    "storage": 300.0,
+    "grid": 112.0,
+    "capex": 972.0,
+    "annual": 118.29956650209601,
+    "cents_kwh": 7.782866217243159
+   },
+   "mid": {
+    "pv": 440.0,
+    "storage": 144.0,
+    "grid": 80.0,
+    "capex": 664.0,
+    "annual": 69.0163380812335,
+    "cents_kwh": 4.108115361978185
+   },
+   "opt": {
+    "pv": 360.0,
+    "storage": 72.0,
+    "grid": 56.0,
+    "capex": 488.0,
+    "annual": 45.916830019394666,
+    "cents_kwh": 2.495479892358406
+   }
+  },
+  "C": {
+   "GW": 2500,
+   "km2_mid": 62500.0,
+   "pct_of_egypt": 6.2375249500998,
+   "TWh": {
+    "pess": 4750.0,
+    "mid": 5250.0,
+    "opt": 5750.0
+   },
+   "GW_per_year_20y": 125.0,
+   "share_of_global_1200GW": 10.416666666666668,
+   "pess": {
+    "pv": 1750.0,
+    "storage": 937.5,
+    "grid": 350.0,
+    "capex": 3037.5,
+    "annual": 369.68614531905007,
+    "cents_kwh": 7.782866217243159
+   },
+   "mid": {
+    "pv": 1375.0,
+    "storage": 450.0,
+    "grid": 250.0,
+    "capex": 2075.0,
+    "annual": 215.6760565038547,
+    "cents_kwh": 4.108115361978185
+   },
+   "opt": {
+    "pv": 1125.0,
+    "storage": 225.0,
+    "grid": 175.0,
+    "capex": 1525.0,
+    "annual": 143.49009381060836,
+    "cents_kwh": 2.4954798923584063
+   }
+  },
+  "D": {
+   "GW": 4000,
+   "km2_mid": 100000.0,
+   "pct_of_egypt": 9.980039920159681,
+   "TWh": {
+    "pess": 7600.0,
+    "mid": 8400.0,
+    "opt": 9200.0
+   },
+   "GW_per_year_20y": 200.0,
+   "share_of_global_1200GW": 16.666666666666664,
+   "pess": {
+    "pv": 2800.0,
+    "storage": 1500.0,
+    "grid": 560.0,
+    "capex": 4860.0,
+    "annual": 591.4978325104801,
+    "cents_kwh": 7.782866217243159
+   },
+   "mid": {
+    "pv": 2200.0,
+    "storage": 720.0,
+    "grid": 400.0,
+    "capex": 3320.0,
+    "annual": 345.0816904061675,
+    "cents_kwh": 4.108115361978185
+   },
+   "opt": {
+    "pv": 1800.0,
+    "storage": 360.0,
+    "grid": 280.0,
+    "capex": 2440.0,
+    "annual": 229.58415009697336,
+    "cents_kwh": 2.495479892358406
+   }
+  }
+ },
+ "paths_cents_per_W": {
+  "import": {
+   "low": 9.0,
+   "mid": 10.0,
+   "high": 12.0
+  },
+  "local_module_import_cells": {
+   "low": 8.8,
+   "mid": 10.0,
+   "high": 11.5
+  },
+  "local_cell_module": {
+   "low": 8.8,
+   "mid": 10.2,
+   "high": 12.0
+  },
+  "integrated_polysilicon_to_module": {
+   "low": 8.6,
+   "mid": 10.4,
+   "high": 12.5
+  }
+ },
+ "fx_B": {
+  "pess": {
+   "capex": 972.0,
+   "savings": 27,
+   "exports": 16,
+   "new_imports": 37.816874999999996,
+   "interest": 29.16,
+   "net": -23.976874999999996,
+   "payback_years": 22.6046511627907
+  },
+  "mid": {
+   "capex": 664.0,
+   "savings": 37,
+   "exports": 32,
+   "new_imports": 24.861395348837213,
+   "interest": 19.919999999999998,
+   "net": 24.21860465116279,
+   "payback_years": 9.623188405797102
+  },
+  "opt": {
+   "capex": 488.0,
+   "savings": 45,
+   "exports": 48,
+   "new_imports": 17.252525252525253,
+   "interest": 14.639999999999999,
+   "net": 61.10747474747474,
+   "payback_years": 5.247311827956989
+  }
+ }
+}
