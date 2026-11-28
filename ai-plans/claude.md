@@ -266,4 +266,4 @@ capex = GW × (pv $/W) + GW × kWh_per_kW × storage $/kWh + GW × grid $/kW
 استرداد = capex ÷ (وفر + 0.5 × صادرات − O&M)
 ```
 
-الأرقام في `data/claude.json`.
+الأرقام في `data/claude.json`. نسخة HTML للموبايل: `ai-plans/claude.html`.
