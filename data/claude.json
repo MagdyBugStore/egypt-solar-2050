@@ -1,0 +1,33 @@
+{
+ "ai": "Claude Sonnet 5.5",
+ "date": "2026-11-28",
+ "capacity_2046_GW": {"low": 300, "mid": 500, "high": 800},
+ "production_2046_TWh": {"pess": 814, "mid": 920, "opt": 1045},
+ "total_cost_bn_usd": {"opt": 285, "mid": 408, "pess": 618},
+ "panel_path": "import + assembly first; cells from 2030; wafer/polysilicon conditional",
+ "panel_price_cents_per_W": {"opt": 10.5, "mid": 12.0, "pess": 14.0},
+ "system_cost_cents_per_kWh": {"opt": 2.6, "mid": 5.0, "pess": 10.0},
+ "net_fx_bn_usd_per_year_2046_50": {"pess": -30.5, "mid": 20.7, "opt": 64.2},
+ "payback_years": {"opt": 4.6, "mid": 10.9, "pess": 33.6},
+ "gdp_2050_bn_usd_const": {"without": 933, "pess": 956, "mid": 1003, "opt": 1027},
+ "jobs": "150-250k peak construction; 50-120k permanent [not documented]",
+ "forced_labour": "excluded as input; risk only",
+ "paths_cents_per_W": {
+  "import": {"opt": 10.5, "mid": 12.0, "pess": 14.0},
+  "local_module_import_cells": {"opt": 10.5, "mid": 11.5, "pess": 13.0},
+  "local_cell_module": {"opt": 10.0, "mid": 11.5, "pess": 13.5},
+  "integrated_polysilicon_to_module": {"opt": 9.5, "mid": 11.5, "pess": 15.0}
+ },
+ "assumptions": {
+  "density_MWdc_per_km2": [30, 45, 60],
+  "yield_kWh_per_kWp": {"pess": 1850, "mid": 2000, "opt": 2200},
+  "curtailment": {"pess": 0.12, "mid": 0.08, "opt": 0.05},
+  "pv_usd_per_W": {"opt": 0.38, "mid": 0.48, "pess": 0.62},
+  "storage_kWh_per_kW": {"opt": 2.0, "mid": 2.5, "pess": 3.5},
+  "storage_usd_per_kWh": {"opt": 60, "mid": 90, "pess": 130},
+  "grid_usd_per_kW": {"opt": 70, "mid": 110, "pess": 160},
+  "wacc": {"opt": 0.07, "mid": 0.09, "pess": 0.11},
+  "gas_usd_per_MMBtu": {"pess": 6, "mid": 8, "opt": 10},
+  "heat_rate_MMBtu_per_MWh": 6.8
+ }
+}
